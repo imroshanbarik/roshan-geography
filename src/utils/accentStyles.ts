@@ -1,0 +1,148 @@
+import type { ChapterAccent } from '../types';
+
+export interface AccentStyleSet {
+  iconBg: string;
+  softBg: string;
+  text: string;
+  border: string;
+  hoverBorder: string;
+  ring: string;
+  gradient: string;
+  button: string;
+  lightBorder: string;
+}
+
+export const ACCENT_STYLES: Record<ChapterAccent, AccentStyleSet> = {
+  indigo: {
+    iconBg: 'bg-indigo-600 text-white',
+    softBg: 'bg-indigo-50',
+    text: 'text-indigo-700',
+    border: 'border-indigo-200',
+    hoverBorder: 'hover:border-indigo-400',
+    ring: 'focus-visible:ring-indigo-500',
+    gradient: 'from-indigo-600 to-blue-600',
+    button: 'bg-indigo-600 hover:bg-indigo-700 text-white',
+    lightBorder: 'border-indigo-100',
+  },
+  emerald: {
+    iconBg: 'bg-emerald-600 text-white',
+    softBg: 'bg-emerald-50',
+    text: 'text-emerald-700',
+    border: 'border-emerald-200',
+    hoverBorder: 'hover:border-emerald-400',
+    ring: 'focus-visible:ring-emerald-500',
+    gradient: 'from-emerald-600 to-teal-600',
+    button: 'bg-emerald-600 hover:bg-emerald-700 text-white',
+    lightBorder: 'border-emerald-100',
+  },
+  amber: {
+    iconBg: 'bg-amber-600 text-white',
+    softBg: 'bg-amber-50',
+    text: 'text-amber-800',
+    border: 'border-amber-200',
+    hoverBorder: 'hover:border-amber-400',
+    ring: 'focus-visible:ring-amber-500',
+    gradient: 'from-amber-500 to-orange-600',
+    button: 'bg-amber-600 hover:bg-amber-700 text-white',
+    lightBorder: 'border-amber-100',
+  },
+  teal: {
+    iconBg: 'bg-teal-600 text-white',
+    softBg: 'bg-teal-50',
+    text: 'text-teal-700',
+    border: 'border-teal-200',
+    hoverBorder: 'hover:border-teal-400',
+    ring: 'focus-visible:ring-teal-500',
+    gradient: 'from-teal-600 to-emerald-600',
+    button: 'bg-teal-600 hover:bg-teal-700 text-white',
+    lightBorder: 'border-teal-100',
+  },
+  rose: {
+    iconBg: 'bg-rose-600 text-white',
+    softBg: 'bg-rose-50',
+    text: 'text-rose-700',
+    border: 'border-rose-200',
+    hoverBorder: 'hover:border-rose-400',
+    ring: 'focus-visible:ring-rose-500',
+    gradient: 'from-rose-600 to-pink-600',
+    button: 'bg-rose-600 hover:bg-rose-700 text-white',
+    lightBorder: 'border-rose-100',
+  },
+  sky: {
+    iconBg: 'bg-sky-600 text-white',
+    softBg: 'bg-sky-50',
+    text: 'text-sky-700',
+    border: 'border-sky-200',
+    hoverBorder: 'hover:border-sky-400',
+    ring: 'focus-visible:ring-sky-500',
+    gradient: 'from-sky-600 to-cyan-600',
+    button: 'bg-sky-600 hover:bg-sky-700 text-white',
+    lightBorder: 'border-sky-100',
+  },
+  violet: {
+    iconBg: 'bg-violet-600 text-white',
+    softBg: 'bg-violet-50',
+    text: 'text-violet-700',
+    border: 'border-violet-200',
+    hoverBorder: 'hover:border-violet-400',
+    ring: 'focus-visible:ring-violet-500',
+    gradient: 'from-violet-600 to-purple-600',
+    button: 'bg-violet-600 hover:bg-violet-700 text-white',
+    lightBorder: 'border-violet-100',
+  },
+  orange: {
+    iconBg: 'bg-orange-600 text-white',
+    softBg: 'bg-orange-50',
+    text: 'text-orange-700',
+    border: 'border-orange-200',
+    hoverBorder: 'hover:border-orange-400',
+    ring: 'focus-visible:ring-orange-500',
+    gradient: 'from-orange-500 to-amber-600',
+    button: 'bg-orange-600 hover:bg-orange-700 text-white',
+    lightBorder: 'border-orange-100',
+  },
+  lime: {
+    iconBg: 'bg-lime-600 text-white',
+    softBg: 'bg-lime-50',
+    text: 'text-lime-800',
+    border: 'border-lime-200',
+    hoverBorder: 'hover:border-lime-400',
+    ring: 'focus-visible:ring-lime-500',
+    gradient: 'from-lime-600 to-emerald-600',
+    button: 'bg-lime-600 hover:bg-lime-700 text-white',
+    lightBorder: 'border-lime-100',
+  },
+  cyan: {
+    iconBg: 'bg-cyan-600 text-white',
+    softBg: 'bg-cyan-50',
+    text: 'text-cyan-800',
+    border: 'border-cyan-200',
+    hoverBorder: 'hover:border-cyan-400',
+    ring: 'focus-visible:ring-cyan-500',
+    gradient: 'from-cyan-600 to-sky-600',
+    button: 'bg-cyan-600 hover:bg-cyan-700 text-white',
+    lightBorder: 'border-cyan-100',
+  },
+  fuchsia: {
+    iconBg: 'bg-fuchsia-600 text-white',
+    softBg: 'bg-fuchsia-50',
+    text: 'text-fuchsia-700',
+    border: 'border-fuchsia-200',
+    hoverBorder: 'hover:border-fuchsia-400',
+    ring: 'focus-visible:ring-fuchsia-500',
+    gradient: 'from-fuchsia-600 to-purple-600',
+    button: 'bg-fuchsia-600 hover:bg-fuchsia-700 text-white',
+    lightBorder: 'border-fuchsia-100',
+  },
+  blue: {
+    iconBg: 'bg-blue-600 text-white',
+    softBg: 'bg-blue-50',
+    text: 'text-blue-700',
+    border: 'border-blue-200',
+    hoverBorder: 'hover:border-blue-400',
+    ring: 'focus-visible:ring-blue-500',
+    gradient: 'from-blue-600 to-indigo-600',
+    button: 'bg-blue-600 hover:bg-blue-700 text-white',
+    lightBorder: 'border-blue-100',
+  },
+};
